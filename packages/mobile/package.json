@@ -5,11 +5,11 @@
   "description": "Expo mobile supervisor for GIT_WIZ",
   "main": "expo-router/entry",
   "scripts": {
-    "start": "node init && expo start",
+    "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "typecheck": "tsc --noEmit",
-    "build": "node init && npm run typecheck",
+    "build": "npm run typecheck",
     "postinstall": "patch-package",
     "test": "vitest run"
   },
