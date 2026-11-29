@@ -13,10 +13,10 @@
     "url": "https://github.com/sriram687/GIT_WIZ"
   },
   "scripts": {
-    "build:daemon": "node ./scripts/build-daemon.mjs",
+    "build:daemon": "node init && node ./scripts/build-daemon.mjs",
     "predev": "npm run build:daemon",
-    "dev": "electron-forge start",
-    "dev:web": "VITE_NO_ELECTRON=1 vite --config vite.renderer.config.ts",
+    "dev": "node init && electron-forge start",
+    "dev:web": "node init && VITE_NO_ELECTRON=1 vite --config vite.renderer.config.ts",
     "prepackage": "npm run build:daemon",
     "package": "electron-forge package",
     "premake": "npm run build:daemon",
